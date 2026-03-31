@@ -1,0 +1,35 @@
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+httpx
+
+# LangChain + RAG
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+
+# Embeddings + Retrieval
+sentence-transformers>=3.0.0
+faiss-cpu
+rank-bm25
+
+# Document loaders
+pypdf
+docx2txt
+beautifulsoup4
+lxml
+requests
+
+# Models
+torch
+transformers
+huggingface_hub>=0.23.0
+
+# Security
+slowapi
+
+# Monitoring
+langfuse
